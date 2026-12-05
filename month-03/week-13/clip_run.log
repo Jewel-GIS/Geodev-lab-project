@@ -1,0 +1,24 @@
+2026-12-05 17:40:13,135 INFO Clipped nigeria_health_facilities.gpkg: 41778 -> 20 features
+2026-12-05 17:40:15,518 INFO Clipped operational_wards.gpkg: 351 -> 7 features
+2026-12-05 17:40:16,113 INFO Clipped Roads.gpkg: 730 -> 730 features
+2026-12-05 17:40:16,613 INFO Clipped Settlements.gpkg: 521 -> 521 features
+2026-12-05 17:40:16,767 INFO Clipped settlements_outside_study_area.gpkg: 566 -> 0 features
+2026-12-05 17:40:16,784 INFO Finished 5 files in 9.4 seconds
+2026-12-05 18:07:50,775 INFO Skipping nigeria_health_facilities.gpkg, output already exists
+2026-12-05 18:07:50,780 INFO Skipping operational_wards.gpkg, output already exists
+2026-12-05 18:07:50,783 INFO Skipping Roads.gpkg, output already exists
+2026-12-05 18:07:50,787 INFO Skipping Settlements.gpkg, output already exists
+2026-12-05 18:07:50,790 INFO Skipping settlements_outside_study_area.gpkg, output already exists
+2026-12-05 18:07:50,827 INFO Finished 5 files in 1.2 seconds
+2026-12-05 18:13:48,369 INFO Skipping nigeria_health_facilities.gpkg, output already exists
+2026-12-05 18:13:48,372 INFO Skipping operational_wards.gpkg, output already exists
+2026-12-05 18:13:48,373 INFO Skipping Roads.gpkg, output already exists
+2026-12-05 18:13:48,375 INFO Skipping Settlements.gpkg, output already exists
+2026-12-05 18:13:48,377 INFO Skipping settlements_outside_study_area.gpkg, output already exists
+2026-12-05 18:13:48,405 INFO Finished 5 files in 0.9 seconds
+2026-12-05 18:15:07,836 INFO Clipped nigeria_health_facilities.gpkg: 41778 -> 20 features
+2026-12-05 18:15:10,416 INFO Clipped operational_wards.gpkg: 351 -> 7 features
+2026-12-05 18:15:10,940 INFO Clipped Roads.gpkg: 730 -> 730 features
+2026-12-05 18:15:11,452 INFO Clipped Settlements.gpkg: 521 -> 521 features
+2026-12-05 18:15:11,550 ERROR Failed on settlements_outside_study_area.gpkg: settlements_outside_study_area.gpkg does not overlap the study area boundary
+2026-12-05 18:15:11,570 INFO Finished 5 files in 8.6 seconds

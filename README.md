@@ -81,3 +81,4 @@ The repository contains the Python development setup, project environment, data 
 - Week 10: Geopandas. Loaded, checked, joined and mapped my study area in code
 - Week 11: Coordinate Reference Systems and Spatial Operations in Python. Reprojected to EPSG:32631
 - Week 12: Raster Inspection, NDVI and zonal statistics
+- Week 13: Batch processing. my_batch.py processes clipping to my study area for every file in a folder and logs each run

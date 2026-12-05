@@ -1,0 +1,6 @@
+file,status,input_features,output_features
+nigeria_health_facilities.gpkg,done,41778,20
+operational_wards.gpkg,done,351,7
+Roads.gpkg,done,730,730
+Settlements.gpkg,done,521,521
+settlements_outside_study_area.gpkg,failed,,
